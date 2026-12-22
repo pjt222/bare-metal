@@ -11,19 +11,6 @@ Everything below is Claude Code-specific and additive to `AGENTS.md`.
 
 ## Claude Code addenda
 
-### Team activation
-
-When the user asks to activate or use a team:
-
-1. Call `ToolSearch("select:TeamCreate")` to load the TeamCreate tool.
-2. Read the team definition from
-   `/mnt/d/dev/p/agent-almanac/teams/<team-name>.md`.
-3. Call `TeamCreate` with the team configuration.
-
-Do not fall back to spawning individual agents via the Agent tool —
-always use TeamCreate for team requests. Available teams are listed
-in `/mnt/d/dev/p/agent-almanac/teams/_registry.yml`.
-
 ### Skills
 
 When the user invokes a skill (`/breathe`, `/meditate`, `/heal`,
